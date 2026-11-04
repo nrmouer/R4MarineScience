@@ -1,5 +1,5 @@
 ## A repo with code and data for Techniques in Marine Science 1 (MB5370) - R for Marine Science
-Within the code file, I have multiple qmd files that I used to practise different dataset managing techniques across four different workshops within my module R4MarineScience. 
+Within the code file, I have multiple qmd files that I used to practise different dataset managing techniques across two different workshops within my module R4MarineScience. 
 
 Workshop 1: Foundations of Data Science — Wrangling and Plotting
   
