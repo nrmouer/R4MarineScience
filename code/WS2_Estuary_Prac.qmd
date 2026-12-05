@@ -285,8 +285,5 @@ fish_stats |>
     y = "Abundance (per day)"
   )
 ```
-```{r}
-gg
-```
  
 
